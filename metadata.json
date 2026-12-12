@@ -1,0 +1,6 @@
+{
+  "name": "Taller 3D — Estudio Ender 3 Pro",
+  "description": "Estudio de impresión 3D con IA para Creality Ender 3 y Ender 3 Pro: generador de modelos STL paramétricos, buscador de archivos gratis, perfiles de laminado y guía paso a paso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
